@@ -4,15 +4,13 @@ import { getFirestore, collection, addDoc, getDocs, getDoc, updateDoc, doc, dele
 
 
 
-// PASTE YOUR OWN FIREBASE PROJECT CONFIGURATION HERE! 
 const firebaseConfig = {
-  apiKey: "AIzaSyBG0_K2diNdCL_u2HVHhAg2rF0n4M8hPW4",
-  authDomain: "pos-a87c1.firebaseapp.com",
-  projectId: "pos-a87c1",
-  storageBucket: "pos-a87c1.firebasestorage.app",
-  messagingSenderId: "16581085506",
-  appId: "1:16581085506:web:16ffa3507fc1adc18220db",
-  measurementId: "G-MD1CDJ6T5E"
+  apiKey: "AIzaSyB47PUgkF89tiBj7U-WgUbUbMPTGP6ANNQ",
+  authDomain: "pos-system-d5ef4.firebaseapp.com",
+  projectId: "pos-system-d5ef4",
+  storageBucket: "pos-system-d5ef4.firebasestorage.app",
+  messagingSenderId: "836513506112",
+  appId: "1:836513506112:web:a67546bfbaea4fb412d0a5"
 };
 
 const app = initializeApp(firebaseConfig);
