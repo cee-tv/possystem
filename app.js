@@ -4,6 +4,7 @@ import { getFirestore, collection, addDoc, getDocs, getDoc, updateDoc, doc, dele
 
 
 
+// PASTE YOUR OWN FIREBASE PROJECT CONFIGURATION HERE! 
 const firebaseConfig = {
   apiKey: "AIzaSyBG0_K2diNdCL_u2HVHhAg2rF0n4M8hPW4",
   authDomain: "pos-a87c1.firebaseapp.com",
@@ -13,7 +14,6 @@ const firebaseConfig = {
   appId: "1:16581085506:web:16ffa3507fc1adc18220db",
   measurementId: "G-MD1CDJ6T5E"
 };
-
 
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
